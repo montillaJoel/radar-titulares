@@ -1,0 +1,3 @@
+IA|Nuevo modelo local
+ ia |Nuevo modelo local
+Web|Curso de Python
